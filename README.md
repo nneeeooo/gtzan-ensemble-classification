@@ -1,4 +1,4 @@
-# Classification of mysic by genre using the ensemble classifier
+# Classification of music by genre using the ensemble classifier
 
 > Author: Andrii Lytvyn<br>
 > Group: KN-415
