@@ -2,7 +2,7 @@ absl-py==2.1.0
 asttokens==2.4.1
 astunparse==1.6.3
 audioread==3.0.1
-certifi==2024.2.2
+certifi==2026.10.18
 cffi==1.16.0
 charset-normalizer==3.3.2
 comm==0.2.2
